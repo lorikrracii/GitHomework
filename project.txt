@@ -1,3 +1,8 @@
 intiliazining project
 adding navbar
 adding login form
+add home page
+add footer
+add content 
+popullate database
+test
